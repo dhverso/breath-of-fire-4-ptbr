@@ -28,9 +28,9 @@ fim desta página).*
 
 ## 📥 Download
 
-**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). Dentro do zip vêm o programa
-`Instalar a Tradução.exe`, a versão dele para Linux (`instalar-linux`), a pasta `data` com a tradução e um guia
-`LEIA-ME.txt`. É o mesmo zip para a Steam e para a GOG. Como instalar: veja **💾 Instalação** abaixo.
+**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). Dentro do zip vêm o instalador para
+Windows, o instalador para Linux e Steam Deck, a tradução e um guia `LEIA-ME.txt`. É o mesmo zip para a Steam e para a
+GOG. Como instalar: veja **💾 Instalação** abaixo.
 
 ## 🎮 O que foi traduzido
 
@@ -60,7 +60,7 @@ São cerca de 9 mil textos.
 | Letras dos créditos e "GAME OVER" | Ficam como no original. |
 | Letreiros desenhados no cenário, como a placa "INN" | Fazem parte da arte do jogo. |
 | Teclado de nome sem acentos | O teclado do jogo original não tem essas letras. |
-| Lançador (a janela de ajustes antes do jogo) e manual em PDF | A tradução só troca arquivos de dentro do jogo. |
+| Inicializador (a janela de ajustes antes do jogo) e manual em PDF | A tradução só troca arquivos de dentro do jogo. |
 
 **Pode aparecer em japonês:** cerca de 70 textos de cenas cortadas ou de teste, que já estão em japonês na versão em
 inglês e ficaram iguais. Não sabemos se dá para chegar a eles jogando.
@@ -69,7 +69,8 @@ inglês e ficaram iguais. Não sabemos se dá para chegar a eles jogando.
 
 - A sua **própria cópia** do **Breath of Fire IV** para **PC**, da **Steam** ou da **GOG**. **Este projeto não distribui
   o jogo.**
-- Pelo menos **235 MB livres** no disco do jogo: é lá que ficam as cópias dos arquivos originais.
+- Pelo menos **600 MB livres** no disco do jogo para instalar. Depois ficam lá uns 170 MB, com as cópias dos arquivos
+  originais.
 
 Testada em 25/12/2026, no Windows:
 
@@ -78,38 +79,41 @@ Testada em 25/12/2026, no Windows:
 | Steam | compilação 23189532 | Instalação, volta ao original, tela de título, jogos salvos, mapa, menus, conversas, loja e luta |
 | GOG | 1.0 hotfix7 | Instalação, volta ao original, tela de título, menus, jogos salvos, mapa, pesca e luta |
 
-Os arquivos que a tradução troca são iguais nas duas lojas. No Linux e no Steam Deck, a tradução **ainda não foi
-testada**.
+Os arquivos que a tradução troca são iguais nas duas lojas. No Linux, o instalador foi
+testado numa cópia do jogo; no Steam Deck, **ainda não foi testado**.
 
 ## 💾 Instalação
+
+**Instalou pelo programa antigo, `Instalar a Tradução.exe`?** Volte o jogo ao original antes: abra o instalador antigo e escolha *Voltar ao original*, ou confira os
+arquivos do jogo pela loja (veja **❓ Não funcionou?**).
 
 **🖥️ Windows**
 
 1. **Feche o jogo.**
-2. Baixe o zip e extraia **tudo** numa pasta sua, nunca dentro da pasta do jogo. Não abra o programa de dentro do zip:
-   ele precisa da pasta `data` ao lado.
-3. Abra o `Instalar a Tradução.exe`. O Windows pode mostrar "O Windows protegeu o computador", porque o programa é novo e
-   não tem assinatura paga: clique em **Mais informações** e em **Executar assim mesmo**.
-4. O instalador procura o jogo da Steam e da GOG sozinho. Se não achar, mostre a pasta do jogo:
-   - **Steam:** botão direito no jogo → *Gerenciar* → *Explorar arquivos locais*.
+2. Baixe o zip e extraia **tudo** numa pasta sua, nunca dentro da pasta do jogo.
+3. Abra o `Instalar (Windows)`. O Windows pode mostrar "O Windows protegeu o computador": clique em **Mais informações** e
+   em **Executar assim mesmo**.
+4. O instalador procura o jogo da Steam e da GOG sozinho. Se não achar, ele abre uma janela para você escolher a pasta:
+   - **Steam:** botão direito no jogo → *Gerenciar* → *Explorar arquivos locais* mostra onde ela fica.
    - **GOG Galaxy:** *Gerenciar instalação* → *Mostrar pasta*.
-5. Instale a tradução e espere a mensagem de que terminou.
-6. **Na Steam, deixe o lançador do jogo em `English`**: a tradução entra no lugar do inglês.
+5. Escolha **1** e espere a mensagem "Tradução instalada!".
+6. **Na Steam, deixe o inicializador do jogo em `English`**: a tradução entra no lugar do inglês.
 
 **🐧 Linux e Steam Deck**
 
 1. No Deck, aperte o botão Steam, vá em *Energia* e em *Mudar para a área de trabalho*.
 2. Baixe o zip e extraia tudo numa pasta sua, fora da pasta do jogo.
-3. Abra o `instalar-linux` com dois toques. Se nada abrir: botão direito no arquivo → *Propriedades* → *Permissões* →
-   marque *É executável*.
-4. A cópia da **GOG não é achada sozinha** aqui: escolha a pasta do jogo.
+3. Abra o `instalar (Linux).sh` com dois toques e escolha *Executar*. Se nada abrir: botão direito no arquivo →
+   *Propriedades* → *Permissões* → marque *É executável*.
+4. A cópia da **GOG não é achada sozinha** aqui: escolha a pasta do jogo na janela.
 
-**Para voltar ao original**, abra o instalador de novo e escolha **Voltar ao original**.
+**Para voltar ao original**, abra o instalador de novo e escolha **2**.
 
 ## 🔒 Segurança
 
 - Baixe a tradução **só pela página de [Releases](../../releases) deste repositório**.
 - O instalador **não usa a internet** e não coleta nada. Ele confere o seu jogo e guarda uma cópia do que vai trocar.
+- Ele é um **script**: dá para abrir os arquivos da pasta `ferramentas` e ler tudo o que ele faz.
 - A tradução **não mexe no programa do jogo** (`BOF4.exe`): só troca arquivos de dados.
 - Faça backup dos seus saves antes de instalar.
 
@@ -117,16 +121,15 @@ testada**.
 
 | Sintoma | Causa provável |
 |---|---|
-| O instalador não acha o jogo | O jogo está fora do lugar padrão, ou é a cópia da GOG no Linux. Mostre a pasta do jogo. |
-| O instalador diz que um arquivo está diferente | O jogo tem um mod ou foi atualizado. A tradução entra inteira ou não entra. Confira os arquivos do jogo pela loja (veja abaixo) e tente de novo. |
-| O jogo continua em inglês ou aparece em japonês | Na Steam, o lançador não está em `English`, ou a instalação não terminou. |
+| O instalador não acha o jogo | O jogo está fora do lugar padrão, ou é a cópia da GOG no Linux. Escolha a pasta do jogo na janela que abrir. |
+| O instalador diz que um arquivo está diferente | O jogo tem a tradução do instalador antigo, um mod, ou foi atualizado. A tradução entra inteira ou não entra. Confira os arquivos do jogo pela loja (veja abaixo) e tente de novo. |
+| O jogo continua em inglês ou aparece em japonês | Na Steam, o inicializador não está em `English`, ou a instalação não terminou. |
 | Travamento ou tela preta | Volte ao original pelo instalador e abra uma issue dizendo onde aconteceu. |
 
 **Conferir os arquivos do jogo:** na Steam, botão direito no jogo → *Propriedades* → *Arquivos instalados* → *Verificar
 integridade dos arquivos*. Na GOG Galaxy, *Gerenciar instalação* → *Verificar / Reparar*.
 
-Se algo der errado, o instalador tenta devolver o jogo como estava, diz como ele ficou e mostra um texto pronto para
-abrir uma issue.
+Se a instalação parar no meio, abra o instalador de novo: ele continua de onde parou, e a opção 2 volta ao original.
 
 ## 🐞 Achou um erro?
 
@@ -137,7 +140,7 @@ jogo e, se puder, mande um print. Toda correção de português também é bem-v
 
 - **Tradução, revisão e ferramentas:** [DHverso](https://github.com/dhverso).
 - **Acompanhe o DHverso:** [site](https://dhverso.com.br), [YouTube](https://www.youtube.com/@dhversobr) e [X](https://x.com/dhverso).
-- **Instalador:** a janela é feita com o [iced](https://iced.rs).
+- **Instalador:** usa o [xdelta3](https://github.com/jmacd/xdelta-gpl), de Joshua MacDonald (GPL 2).
 - **Fonte livre** usada no banner: Marcellus (licença OFL).
 
 **Como foi feita:** a tradução usou ferramentas de IA, com revisão, seguindo o texto em inglês com o japonês de apoio,
