@@ -53,4 +53,4 @@ body:
     id: plataforma
     attributes:
       label: Onde você joga
-      placeholder: "Steam no Windows / GOG no Windows / Steam Deck"
+      placeholder: "Steam no Windows / GOG no Windows / Steam Deck / PS1 no DuckStation"

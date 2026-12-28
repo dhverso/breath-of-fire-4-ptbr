@@ -1,14 +1,14 @@
 ![Breath of Fire IV — Tradução PT-BR](imagens/banner.png)
 
-# 🐉 Breath of Fire IV (PC) — Tradução PT-BR
+# 🐉 Breath of Fire IV (PC e PS1) — Tradução PT-BR
 
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20(BR)-009c3b)
-![Plataforma](https://img.shields.io/badge/plataforma-PC-1b2838)
-![Versão do jogo](https://img.shields.io/badge/vers%C3%A3o%20do%20jogo-Steam%20e%20GOG-555)
+![Plataforma](https://img.shields.io/badge/plataforma-PC%20%2F%20PS1-1b2838)
+![Versão do jogo](https://img.shields.io/badge/vers%C3%A3o%20do%20jogo-Steam%20e%20GOG%20(PC)%20%7C%20EUA%20(PS1)-555)
 ![Release](https://img.shields.io/github/v/release/dhverso/breath-of-fire-4-ptbr?include_prereleases&label=patch)
 ![Uso](https://img.shields.io/badge/uso-n%C3%A3o--comercial-c0392b)
 
-Tradução de fã do **Breath of Fire IV** (PC, Steam e GOG).
+Tradução de fã do **Breath of Fire IV**, para **PC** (Steam e GOG) e para **PS1** (versão americana).
 **Tradução completa para o português do Brasil**, com história, diálogos, menus, magias, itens, equipamentos,
 monstros, lugares e imagens com texto em português.
 
@@ -25,12 +25,16 @@ fim desta página).*
 | Tela inicial | Conversa |
 | ![Menu do jogo](imagens/fotos/03.jpg) | ![Luta](imagens/fotos/04.jpg) |
 | Menu do jogo | Luta |
+| ![Conversa no PS1](imagens/fotos/05.jpg) | ![Luta no PS1](imagens/fotos/06.jpg) |
+| Conversa (PS1) | Luta (PS1) |
 
 ## 📥 Download
 
-**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). Dentro do zip vêm o instalador para
-Windows, o instalador para Linux e Steam Deck, a tradução e um guia `LEIA-ME.txt`. É o mesmo zip para a Steam e para a
-GOG. Como instalar: veja **💾 Instalação** abaixo.
+**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). São dois arquivos; baixe só o do lugar em que
+você joga. Cada zip traz um guia `LEIA-ME.txt`, e o passo a passo está em **💾 Instalação**, abaixo.
+
+- **`BOF4_PTBR_PC`:** para a **Steam** e a **GOG**. Traz o instalador para Windows e o instalador para Linux e Steam Deck.
+- **`BOF4_PTBR_PS1`:** para o jogo de **PlayStation**, na versão **americana** (SLUS-01324). Traz um patch `.xdelta`.
 
 ## 🎮 O que foi traduzido
 
@@ -42,7 +46,8 @@ GOG. Como instalar: veja **💾 Instalação** abaixo.
   dos minijogos.
 - **Acentos:** as fontes do jogo ganharam as letras acentuadas do português.
 
-São cerca de 9 mil textos.
+São cerca de 9 mil textos no PC e no PS1. No PS1 as caixas são menores, então alguns nomes de menu, itens e golpes ficaram
+mais curtos ou diferentes.
 
 ### Alguns exemplos
 
@@ -60,15 +65,18 @@ São cerca de 9 mil textos.
 | Letras dos créditos e "GAME OVER" | Ficam como no original. |
 | Letreiros desenhados no cenário, como a placa "INN" | Fazem parte da arte do jogo. |
 | Teclado de nome sem acentos | O teclado do jogo original não tem essas letras. |
-| Inicializador (a janela de ajustes antes do jogo) e manual em PDF | A tradução só troca arquivos de dentro do jogo. |
+| Inicializador (a janela de ajustes antes do jogo) e manual em PDF, no PC | A tradução só troca arquivos de dentro do jogo. |
 
 **Pode aparecer em japonês:** cerca de 70 textos de cenas cortadas ou de teste, que já estão em japonês na versão em
 inglês e ficaram iguais. Não sabemos se dá para chegar a eles jogando.
 
 ## 💿 O que você precisa
 
-- A sua **própria cópia** do **Breath of Fire IV** para **PC**, da **Steam** ou da **GOG**. **Este projeto não distribui
-  o jogo.**
+**Este projeto não distribui o jogo.** Você precisa da sua **própria cópia**.
+
+### No PC
+
+- O **Breath of Fire IV** para **PC**, da **Steam** ou da **GOG**.
 - Pelo menos **600 MB livres** no disco do jogo para instalar. Depois ficam lá uns 170 MB, com as cópias dos arquivos
   originais.
 
@@ -82,7 +90,27 @@ Testada em 25/12/2026, no Windows:
 Os arquivos que a tradução troca são iguais nas duas lojas. No Linux, o instalador foi
 testado numa cópia do jogo; no Steam Deck, **ainda não foi testado**.
 
+### No PS1
+
+- O jogo na versão **americana** de PlayStation (SLUS-01324), sem modificação, em `.bin` e `.cue`, com **duas faixas**:
+  `(Track 1).bin` e `(Track 2).bin`. A europeia e a japonesa não servem.
+- Um emulador de PS1, como o **[DuckStation](https://github.com/stenzek/duckstation)**. A tradução foi testada em emulador e
+  **não foi testada num PlayStation de verdade**.
+
+Só a **faixa 1** muda. Confira se a sua é a certa:
+
+| | |
+|---|---|
+| CRC32 | `29D0F94C` |
+| MD5 | `145a7d7ac3469fcb974bbb309ebd61b1` |
+| SHA-1 | `24be71b32aeb52a930bc08dccda5db61e904de8a` |
+| Tamanho | 645.066.576 bytes |
+
+**Jogo em `.chd`, `.pbp` ou num `.bin` só não serve**, mesmo sendo o americano: o patch precisa das duas faixas separadas.
+
 ## 💾 Instalação
+
+### No PC (Steam e GOG)
 
 **Instalou pelo programa antigo, `Instalar a Tradução.exe`?** Volte o jogo ao original antes: abra o instalador antigo e escolha *Voltar ao original*, ou confira os
 arquivos do jogo pela loja (veja **❓ Não funcionou?**).
@@ -109,12 +137,24 @@ arquivos do jogo pela loja (veja **❓ Não funcionou?**).
 
 **Para voltar ao original**, abra o instalador de novo e escolha **2**.
 
+### No PS1
+
+1. Faça uma **cópia da pasta do jogo** e trabalhe nela. Não mude o nome dos arquivos.
+2. Aplique o `.xdelta` na **faixa 1** da cópia:
+   - **🖥️ No PC:** use o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher). Em *Original file* escolha o arquivo
+     `(Track 1).bin`, em *XDelta patch* escolha o `.xdelta` e clique em *Apply patch*. Ele grava por cima do arquivo escolhido.
+   - **⌨️ Pela linha de comando:** `xdelta3 -d -s "original (Track 1).bin" ARQUIVO.xdelta "traduzido (Track 1).bin"` (troque
+     `ARQUIVO.xdelta` pelo nome do arquivo que veio no zip). Depois ponha o traduzido no lugar da faixa 1, com o mesmo nome.
+3. Abra o `.cue` da cópia no emulador.
+
+O save do Memory Card deve continuar valendo; faça uma cópia dele antes. **Para atualizar**, aplique o patch novo na faixa 1 **original**, não na já traduzida.
+
 ## 🔒 Segurança
 
 - Baixe a tradução **só pela página de [Releases](../../releases) deste repositório**.
-- O instalador **não usa a internet** e não coleta nada. Ele confere o seu jogo e guarda uma cópia do que vai trocar.
+- **No PC:** o instalador **não usa a internet** e não coleta nada. Ele confere o seu jogo e guarda uma cópia do que vai trocar.
 - Ele é um **script**: dá para abrir os arquivos da pasta `ferramentas` e ler tudo o que ele faz.
-- A tradução **não mexe no programa do jogo** (`BOF4.exe`): só troca arquivos de dados.
+- A tradução **não mexe no programa do jogo** (`BOF4.exe` no PC, `SLUS_013.24` no PS1): só troca arquivos de dados.
 - Faça backup dos seus saves antes de instalar.
 
 ## ❓ Não funcionou?
@@ -123,13 +163,16 @@ arquivos do jogo pela loja (veja **❓ Não funcionou?**).
 |---|---|
 | O instalador não acha o jogo | O jogo está fora do lugar padrão, ou é a cópia da GOG no Linux. Escolha a pasta do jogo na janela que abrir. |
 | O instalador diz que um arquivo está diferente | O jogo tem a tradução do instalador antigo, um mod, ou foi atualizado. A tradução entra inteira ou não entra. Confira os arquivos do jogo pela loja (veja abaixo) e tente de novo. |
-| O jogo continua em inglês ou aparece em japonês | Na Steam, o inicializador não está em `English`, ou a instalação não terminou. |
-| Travamento ou tela preta | Volte ao original pelo instalador e abra uma issue dizendo onde aconteceu. |
+| O jogo continua em inglês ou aparece em japonês (PC) | Na Steam, o inicializador não está em `English`, ou a instalação não terminou. |
+| O Delta Patcher diz que o arquivo não confere (PS1) | A faixa 1 não é a americana sem modificação, ou já está traduzida. Confira o MD5 acima. |
+| O jogo não abre ou fica sem música (PS1) | Falta a faixa 2, o jogo era um `.bin` só, ou o nome de um arquivo mudou. O `.cue` e as duas faixas ficam na mesma pasta, com os nomes de antes. |
+| Textos em inglês ou letras trocadas (PS1) | Você carregou um *save state* antigo. Feche o jogo, abra de novo e continue pelo save do Memory Card. |
+| Travamento ou tela preta | Abra uma issue dizendo onde aconteceu. No PC, dá para voltar ao original pelo instalador. |
 
-**Conferir os arquivos do jogo:** na Steam, botão direito no jogo → *Propriedades* → *Arquivos instalados* → *Verificar
+**Conferir os arquivos do jogo (PC):** na Steam, botão direito no jogo → *Propriedades* → *Arquivos instalados* → *Verificar
 integridade dos arquivos*. Na GOG Galaxy, *Gerenciar instalação* → *Verificar / Reparar*.
 
-Se a instalação parar no meio, abra o instalador de novo: ele continua de onde parou, e a opção 2 volta ao original.
+Se a instalação no PC parar no meio, abra o instalador de novo: ele continua de onde parou, e a opção 2 volta ao original.
 
 ## 🐞 Achou um erro?
 
@@ -150,10 +193,10 @@ com o contexto da história e o jeito de falar de cada personagem. Se achar uma 
 ## ⚖️ Aviso legal e uso
 
 - Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
-- **Não temos nenhuma ligação** com a Capcom, a Valve, a GOG ou qualquer outra empresa envolvida no jogo. O projeto não é
+- **Não temos nenhuma ligação** com a Capcom, a Sony, a Valve, a GOG ou qualquer outra empresa envolvida no jogo. O projeto não é
   oficial, nem aprovado ou apoiado por elas.
 - *Breath of Fire IV* e todos os nomes, marcas e personagens pertencem aos seus donos (© CAPCOM).
-- O pacote contém **só as diferenças da tradução e o instalador**, e **não funciona sem o jogo original**. O jogo não é
+- Os pacotes contêm **só as diferenças da tradução** (e o instalador, no PC) e **não funcionam sem o jogo original**. O jogo não é
   distribuído aqui: não peça nem compartilhe cópias do jogo neste repositório.
 - Pode usar e compartilhar a tradução à vontade, **de graça**. Ela **não pode ser vendida** nem monetizada. Se alguém
   cobrou por ela, você foi enganado. Veja [LICENSE.txt](LICENSE.txt).
