@@ -25,8 +25,6 @@ fim desta página).*
 | Tela inicial | Conversa |
 | ![Menu do jogo](imagens/fotos/03.jpg) | ![Luta](imagens/fotos/04.jpg) |
 | Menu do jogo | Luta |
-| ![Conversa no PS1](imagens/fotos/05.jpg) | ![Luta no PS1](imagens/fotos/06.jpg) |
-| Conversa (PS1) | Luta (PS1) |
 
 ## 📥 Download
 
