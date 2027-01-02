@@ -86,7 +86,7 @@ Testada em 01/01/2027, no Windows:
 | GOG | 1.0 hotfix7 | Instalação, volta ao original, tela de título, menus, jogos salvos, mapa, pesca e luta |
 
 Os arquivos que a tradução troca são iguais nas duas lojas. No Linux, o instalador foi
-testado numa cópia do jogo; no Steam Deck, **ainda não foi testado**.
+testado numa cópia do jogo.
 
 ### No PS1
 
